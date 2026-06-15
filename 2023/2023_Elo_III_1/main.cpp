@@ -14,6 +14,7 @@ void putere(int n, int &x, int &p){
             return;
         }
     }
+    p=1;
 }
 
 int main()
